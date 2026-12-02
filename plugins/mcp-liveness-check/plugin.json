@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mcp-liveness-check",
+  "version": "0.1.0",
+  "description": "Prove an MCP connector is really alive before relying on it: four evidence layers (transport, artifact, access, output), green only on access or output, no second client on single-login servers, stdio cost check. Instructions only, no scripts.",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "health-check",
+    "connectors",
+    "monitoring",
+    "observability"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}

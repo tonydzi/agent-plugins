@@ -162,6 +162,18 @@
         "source": "local",
         "path": "./plugins/simplest-build-first"
       }
+    },
+    {
+      "name": "mcp-liveness-check",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mcp-liveness-check"
+      }
     }
   ]
 }
