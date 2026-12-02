@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "instruction-file-revision",
+  "version": "0.1.0",
+  "description": "Shorten or restructure CLAUDE.md, AGENTS.md or any always-loaded rules file without dropping a rule: requirement map, byte-span inventory, cold-reader probes with negative controls, outside reviewer, hash-bound apply. Instructions only, no scripts.",
+  "license": "MIT",
+  "keywords": [
+    "claude-md",
+    "agents-md",
+    "prompt-engineering",
+    "instructions",
+    "refactoring",
+    "review"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}
