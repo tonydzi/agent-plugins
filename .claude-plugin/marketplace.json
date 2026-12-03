@@ -199,6 +199,22 @@
         "refactoring",
         "review"
       ]
+    },
+    {
+      "name": "finite-batch-job",
+      "source": "./plugins/finite-batch-job",
+      "description": "Turns a huge list of identical items into a scheduled job that eats a few items per run and switches itself off when done. Judges wide vs deep work first, requires a named consumer, a stable item key, a per-item retry cap and a run log that detects the end and stalls. Instructions only: runs no code.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "batch",
+        "queue",
+        "scheduled-job",
+        "rate-limits",
+        "automation",
+        "agent-reliability"
+      ]
     }
   ]
 }

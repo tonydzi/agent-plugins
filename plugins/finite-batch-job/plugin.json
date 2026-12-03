@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "finite-batch-job",
+  "version": "0.1.0",
+  "description": "Turns a huge list of identical items into a scheduled job that eats a few items per run and switches itself off when done. Judges wide vs deep work first, requires a named consumer, a stable item key, a per-item retry cap and a run log that detects the end and stalls. Instructions only: runs no code.",
+  "license": "MIT",
+  "keywords": [
+    "batch",
+    "queue",
+    "scheduled-job",
+    "rate-limits",
+    "automation",
+    "agent-reliability"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}
