@@ -198,6 +198,18 @@
         "source": "local",
         "path": "./plugins/finite-batch-job"
       }
+    },
+    {
+      "name": "commitment-ledger",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "local",
+        "path": "./plugins/commitment-ledger"
+      }
     }
   ]
 }

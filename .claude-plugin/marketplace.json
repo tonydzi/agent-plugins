@@ -215,6 +215,21 @@
         "automation",
         "agent-reliability"
       ]
+    },
+    {
+      "name": "commitment-ledger",
+      "source": "./plugins/commitment-ledger",
+      "description": "Captures promises from calls, chats and meeting notes with a verbatim quote, a source, whose promise it is and a review date, then sweeps overdue ones: one reminder for theirs, keep or renegotiate ours, close only with evidence. Instructions only: runs no code.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "commitments",
+        "follow-up",
+        "meeting-notes",
+        "action-items",
+        "accountability"
+      ]
     }
   ]
 }
