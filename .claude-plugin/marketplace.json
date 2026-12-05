@@ -230,6 +230,21 @@
         "action-items",
         "accountability"
       ]
+    },
+    {
+      "name": "new-rule-intake",
+      "source": "./plugins/new-rule-intake",
+      "description": "Turn a new standing rule for a coding agent into one that loads and gets checked: dedupe, route to the right homes, trace in the always-loaded layer, an executable door, and bans locked at every starter. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "claude-md",
+        "agents-md",
+        "rules",
+        "memory",
+        "hooks",
+        "governance"
+      ]
     }
   ]
 }

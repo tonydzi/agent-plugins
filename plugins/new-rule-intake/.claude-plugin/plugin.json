@@ -1,0 +1,19 @@
+{
+  "name": "new-rule-intake",
+  "version": "0.1.0",
+  "description": "Turn a new standing rule for a coding agent into one that loads and gets checked: dedupe, route to the right homes, trace in the always-loaded layer, an executable door, and bans locked at every starter. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-md",
+    "agents-md",
+    "rules",
+    "memory",
+    "hooks",
+    "governance"
+  ],
+  "skills": "./skills/"
+}

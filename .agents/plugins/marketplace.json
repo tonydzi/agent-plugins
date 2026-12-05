@@ -210,6 +210,18 @@
         "source": "local",
         "path": "./plugins/commitment-ledger"
       }
+    },
+    {
+      "name": "new-rule-intake",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/new-rule-intake"
+      }
     }
   ]
 }
