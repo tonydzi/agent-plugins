@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "slow-machine-triage",
+  "version": "0.1.0",
+  "description": "Triage for a developer machine that is slow, hot or swapping while running coding agents: record the complaint, take one grouped measurement, pick the cause class from data (RAM pressure, heat limits, tool servers multiplied per session, wrapper commands, indexers on short ticks), make one reversible change and prove it with the same measurement. Instructions only: runs no code.",
+  "license": "MIT",
+  "keywords": [
+    "performance",
+    "triage",
+    "mcp",
+    "thermal",
+    "memory-pressure",
+    "agent-reliability"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}

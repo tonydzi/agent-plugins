@@ -245,6 +245,38 @@
         "hooks",
         "governance"
       ]
+    },
+    {
+      "name": "slow-machine-triage",
+      "source": "./plugins/slow-machine-triage",
+      "description": "Triage for a developer machine that is slow, hot or swapping while running coding agents: record the complaint, take one grouped measurement, pick the cause class from data (RAM pressure, heat limits, tool servers multiplied per session, wrapper commands, indexers on short ticks), make one reversible change and prove it with the same measurement. Instructions only: runs no code.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "performance",
+        "triage",
+        "mcp",
+        "thermal",
+        "memory-pressure",
+        "agent-reliability"
+      ]
+    },
+    {
+      "name": "scheduled-agent-cost-cut",
+      "source": "./plugins/scheduled-agent-cost-cut",
+      "description": "Cut the token cost of scheduled LLM agent jobs: measure cost per run with code, then apply levers in order (code pre-gate with exit codes 0/10/other plus a short model step, lower frequency with a watchdog exception, narrow carried prefix, cheaper model last, call cap enforced by a hook, retire jobs without consumers), change one job first and prove savings with the same instrument. Instructions only: runs no code.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "token-cost",
+        "scheduled-jobs",
+        "cron",
+        "pre-gate",
+        "llm-ops",
+        "agent-reliability"
+      ]
     }
   ]
 }

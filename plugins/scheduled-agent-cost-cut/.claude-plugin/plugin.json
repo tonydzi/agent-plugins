@@ -1,0 +1,20 @@
+{
+  "name": "scheduled-agent-cost-cut",
+  "version": "0.1.0",
+  "description": "Cut the token cost of scheduled LLM agent jobs: measure cost per run with code, then apply levers in order (code pre-gate with exit codes 0/10/other plus a short model step, lower frequency with a watchdog exception, narrow carried prefix, cheaper model last, call cap enforced by a hook, retire jobs without consumers), change one job first and prove savings with the same instrument. Instructions only: runs no code.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": [
+    "token-cost",
+    "scheduled-jobs",
+    "cron",
+    "pre-gate",
+    "llm-ops",
+    "agent-reliability"
+  ],
+  "skills": "./skills/"
+}
