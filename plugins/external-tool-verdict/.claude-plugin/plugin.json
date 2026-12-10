@@ -1,0 +1,19 @@
+{
+  "name": "external-tool-verdict",
+  "version": "0.1.0",
+  "description": "Decide whether to take a third-party tool into your stack: live sandbox trial, feature table against your current part, simpler alternatives, and one verdict (ADOPT, CANARY, STEAL-IDEA, PARK) with its follow-up. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "tool-evaluation",
+    "build-vs-buy",
+    "canary",
+    "decision-log",
+    "dependencies",
+    "due-diligence"
+  ],
+  "skills": "./skills/"
+}
