@@ -277,6 +277,21 @@
         "llm-ops",
         "agent-reliability"
       ]
+    },
+    {
+      "name": "seams-first-spec",
+      "source": "./plugins/seams-first-spec",
+      "description": "Verified spec before a multi-file change: check every real path, pin only the seams where parallel workers could diverge, one owner per file, review depth by cost of error, risks and rollback. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "architecture",
+        "spec",
+        "planning",
+        "multi-agent",
+        "code-review",
+        "interfaces"
+      ]
     }
   ]
 }

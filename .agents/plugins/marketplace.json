@@ -246,6 +246,18 @@
         "source": "local",
         "path": "./plugins/scheduled-agent-cost-cut"
       }
+    },
+    {
+      "name": "seams-first-spec",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/seams-first-spec"
+      }
     }
   ]
 }

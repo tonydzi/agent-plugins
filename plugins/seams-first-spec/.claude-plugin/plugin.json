@@ -1,0 +1,19 @@
+{
+  "name": "seams-first-spec",
+  "version": "0.1.0",
+  "description": "Verified spec before a multi-file change: check every real path, pin only the seams where parallel workers could diverge, one owner per file, review depth by cost of error, risks and rollback. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "spec",
+    "planning",
+    "multi-agent",
+    "code-review",
+    "interfaces"
+  ],
+  "skills": "./skills/"
+}
