@@ -1,8 +1,8 @@
 # agent-plugins
 
 One catalog for my agent plugins. Add it once, then install any plugin from it by name.
-Each plugin lives in its own repository under `plugin/`; this repository only lists them,
-so a plugin's code and history stay in one place.
+The catalog includes plugins maintained here under `plugins/` and plugins
+maintained in separate repositories.
 
 ## Install
 
@@ -34,10 +34,22 @@ Replace `break-it-first` with any name from the table.
 | `compact-canon` | Prints a filled 7-header block to paste after /compact so decisions, paths and values survive. | [tonydzi/compact-canon](https://github.com/tonydzi/compact-canon) |
 | `sqlite-graph-memory` | Recall workflow for linked markdown notes through a separately configured sqlite-graph-memory MCP server. | [tonydzi/sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) |
 | `charm-os` | Stop hook that records each turn in a local SQLite file, plus decision memo and trace eval skills. Needs python3. | [tonydzi/charm-os](https://github.com/tonydzi/charm-os) |
+| `five-whys-root-cause` | Root-cause a defect that keeps coming back: five whys with evidence at every step. | [`plugins/five-whys-root-cause/`](plugins/five-whys-root-cause/) |
+| `prove-build-works` | Prove a build works before saying done: live data, break it on purpose, rerun. | [`plugins/prove-build-works/`](plugins/prove-build-works/) |
+| `session-handoff` | Hand a task to another agent session or machine without losing state. | [`plugins/session-handoff/`](plugins/session-handoff/) |
+| `simplest-build-first` | Pick the smallest working implementation and define when to expand it. | [`plugins/simplest-build-first/`](plugins/simplest-build-first/) |
+| `mcp-liveness-check` | Verify an MCP connector with evidence from transport through tool output. | [`plugins/mcp-liveness-check/`](plugins/mcp-liveness-check/) |
+| `instruction-file-revision` | Shorten instruction files while checking that every requirement still holds. | [`plugins/instruction-file-revision/`](plugins/instruction-file-revision/) |
+| `finite-batch-job` | Schedule a finite batch in small runs with retries, progress tracking and a stop condition. | [`plugins/finite-batch-job/`](plugins/finite-batch-job/) |
+| `commitment-ledger` | Record who promised what, keep the source and follow up when commitments are due. | [`plugins/commitment-ledger/`](plugins/commitment-ledger/) |
+| `new-rule-intake` | Deduplicate a new standing rule, route it to the right file and add a check that it loads. | [`plugins/new-rule-intake/`](plugins/new-rule-intake/) |
+| `slow-machine-triage` | Measure and isolate what makes a developer machine slow, hot or memory-constrained. | [`plugins/slow-machine-triage/`](plugins/slow-machine-triage/) |
+| `scheduled-agent-cost-cut` | Measure token costs for a scheduled agent and verify savings after changing one job. | [`plugins/scheduled-agent-cost-cut/`](plugins/scheduled-agent-cost-cut/) |
+| `seams-first-spec` | Specify shared interfaces, ownership and rollback before a multi-file change. | [`plugins/seams-first-spec/`](plugins/seams-first-spec/) |
+| `external-tool-verdict` | Trial a third-party tool in a sandbox and decide whether to adopt it. | [`plugins/external-tool-verdict/`](plugins/external-tool-verdict/) |
+| `merged-branch-cleanup` | Verify branch tips are merged before cleaning up Git branches. | [`plugins/merged-branch-cleanup/`](plugins/merged-branch-cleanup/) |
+| `safe-app-restart` | Restart a single unresponsive app while preserving resumable state. | [`plugins/safe-app-restart/`](plugins/safe-app-restart/) |
 
-| `five-whys-root-cause` | Root-cause a defect that keeps coming back: five whys with evidence at every step. |
-| `prove-build-works` | Prove a build works before saying done: live data, break it on purpose, rerun. |
-| `session-handoff` | Hand a task to another agent session or machine without losing state. |
 All plugins except `charm-os` are instructions only: they ship markdown skills and run no code.
 `charm-os` ships a Stop hook that runs locally and sends nothing over the network.
 
@@ -49,9 +61,12 @@ All plugins except `charm-os` are instructions only: they ship markdown skills a
 ## How it works
 
 `.claude-plugin/marketplace.json` (Claude Code) and `.agents/plugins/marketplace.json` (Codex)
-point to each plugin with a `git-subdir` source: the `plugin` folder of the plugin's own
-repository on its `main` branch. Installing a plugin fetches only that folder.
+describe the same plugins for their respective clients. A source can point to:
+
+- The `plugin/` folder of an external repository on its `main` branch.
+- The root of an external repository, as with `charm-os`.
+- A directory in this catalog under `plugins/<name>/`.
 
 ## License
 
-[MIT](LICENSE.md) for this catalog. Each plugin carries its own license in its repository.
+[MIT](LICENSE.md) for this catalog. See each plugin's source for its license.
