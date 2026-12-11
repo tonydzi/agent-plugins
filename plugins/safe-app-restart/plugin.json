@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "safe-app-restart",
+  "version": "0.1.0",
+  "description": "Restart one hung app, browser or agent session without losing context: identify the exact instance, save resumable state, quit gracefully, force-stop only by PID, relaunch the same profile and prove the new instance answers. Instructions only, no scripts.",
+  "license": "MIT",
+  "keywords": [
+    "restart",
+    "hung-app",
+    "process-management",
+    "browser",
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}

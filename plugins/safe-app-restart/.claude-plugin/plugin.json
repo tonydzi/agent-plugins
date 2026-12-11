@@ -1,0 +1,21 @@
+{
+  "name": "safe-app-restart",
+  "version": "0.1.0",
+  "description": "Restart one hung app, browser or agent session without losing context: identify the exact instance, save resumable state, quit gracefully, force-stop only by PID, relaunch the same profile and prove the new instance answers. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": [
+    "restart",
+    "hung-app",
+    "process-management",
+    "browser",
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "skills": "./skills/"
+}

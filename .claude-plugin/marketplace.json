@@ -307,6 +307,39 @@
         "dependencies",
         "due-diligence"
       ]
+    },
+    {
+      "name": "merged-branch-cleanup",
+      "source": "./plugins/merged-branch-cleanup",
+      "description": "Safe git branch cleanup after merged PRs: audit, delete only branches whose tip SHA is provably merged (squash-merge safe), restore file before deleting, and turn on delete_branch_on_merge. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "git",
+        "branches",
+        "cleanup",
+        "github",
+        "squash-merge",
+        "repository-hygiene"
+      ]
+    },
+    {
+      "name": "safe-app-restart",
+      "source": "./plugins/safe-app-restart",
+      "description": "Restart one hung app, browser or agent session without losing context: identify the exact instance, save resumable state, quit gracefully, force-stop only by PID, relaunch the same profile and prove the new instance answers. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "restart",
+        "hung-app",
+        "process-management",
+        "browser",
+        "macos",
+        "windows",
+        "linux"
+      ]
     }
   ]
 }

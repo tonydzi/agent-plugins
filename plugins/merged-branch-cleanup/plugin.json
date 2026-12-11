@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "merged-branch-cleanup",
+  "version": "0.1.0",
+  "description": "Safe git branch cleanup after merged PRs: audit, delete only branches whose tip SHA is provably merged (squash-merge safe), restore file before deleting, and turn on delete_branch_on_merge. Instructions only, no scripts.",
+  "license": "MIT",
+  "keywords": [
+    "git",
+    "branches",
+    "cleanup",
+    "github",
+    "squash-merge",
+    "repository-hygiene"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}
