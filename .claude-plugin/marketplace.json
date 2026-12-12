@@ -355,6 +355,21 @@
         "regression-test",
         "test-quality"
       ]
+    },
+    {
+      "name": "package-as-product",
+      "source": "./plugins/package-as-product",
+      "description": "Package a tool, fix or script for strangers instead of shipping a snippet: a README in a fixed nine-block order, self-explaining code with a built-in selftest, and a publish gate with two leak scanners and a post-push check. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "open-source",
+        "readme",
+        "release",
+        "packaging",
+        "secret-scanning"
+      ]
     }
   ]
 }

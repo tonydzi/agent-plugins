@@ -1,0 +1,19 @@
+{
+  "name": "package-as-product",
+  "version": "0.1.0",
+  "description": "Package a tool, fix or script for strangers instead of shipping a snippet: a README in a fixed nine-block order, self-explaining code with a built-in selftest, and a publish gate with two leak scanners and a post-push check. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "development",
+  "keywords": [
+    "open-source",
+    "readme",
+    "release",
+    "packaging",
+    "secret-scanning"
+  ],
+  "skills": "./skills/"
+}

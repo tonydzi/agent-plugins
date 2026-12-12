@@ -306,6 +306,18 @@
         "source": "local",
         "path": "./plugins/red-first-review"
       }
+    },
+    {
+      "name": "package-as-product",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/package-as-product"
+      }
     }
   ]
 }
