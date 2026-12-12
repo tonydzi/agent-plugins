@@ -340,6 +340,21 @@
         "windows",
         "linux"
       ]
+    },
+    {
+      "name": "red-first-review",
+      "source": "./plugins/red-first-review",
+      "description": "Review a pull request by measuring which of its guards its own test suite actually catches: neutralise each guard one at a time, rerun the suite, report every survivor with a paste-ready test that is proven red for the right reason. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "code-review",
+        "mutation-testing",
+        "pull-request",
+        "regression-test",
+        "test-quality"
+      ]
     }
   ]
 }
