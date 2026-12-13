@@ -330,6 +330,18 @@
         "source": "local",
         "path": "./plugins/tool-health-verdict"
       }
+    },
+    {
+      "name": "pr-reviewer-replies",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pr-reviewer-replies"
+      }
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "name": "pr-reviewer-replies",
+  "version": "0.1.0",
+  "description": "Answer reviewers on your pull requests in other people's repositories: read who really spoke last, fix in code and wait for CI before replying, treat stale and intake bots correctly, count your own unanswered comments, and read every posted reply back. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "development",
+  "keywords": [
+    "code-review",
+    "pull-request",
+    "open-source",
+    "github",
+    "maintainers"
+  ],
+  "skills": "./skills/"
+}
