@@ -370,6 +370,21 @@
         "packaging",
         "secret-scanning"
       ]
+    },
+    {
+      "name": "tool-health-verdict",
+      "source": "./plugins/tool-health-verdict",
+      "description": "Answer 'is X working?' with a measured GREEN, WARN or RED verdict: an existing health check first, otherwise two independent pieces of live evidence, every age checked against the clock, and a fixed answer block that names what was not checked. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "health-check",
+        "monitoring",
+        "observability",
+        "devops",
+        "verification"
+      ]
     }
   ]
 }
