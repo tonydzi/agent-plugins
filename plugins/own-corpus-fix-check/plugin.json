@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "own-corpus-fix-check",
+  "version": "0.1.0",
+  "description": "Verify someone else's fix on your own large real corpus before reviewing it: pin base and PR commits, run a counters-only evaluate function on both trees, report improved, same and worse files, and prove the metric is live with a negative control. Instructions only, no scripts.",
+  "license": "MIT",
+  "keywords": [
+    "benchmark",
+    "code-review",
+    "pull-request",
+    "regression",
+    "verification"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}

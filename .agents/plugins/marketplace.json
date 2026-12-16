@@ -342,6 +342,30 @@
         "source": "local",
         "path": "./plugins/pr-reviewer-replies"
       }
+    },
+    {
+      "name": "own-corpus-fix-check",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/own-corpus-fix-check"
+      }
+    },
+    {
+      "name": "cross-vendor-orchestrator",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cross-vendor-orchestrator"
+      }
     }
   ]
 }

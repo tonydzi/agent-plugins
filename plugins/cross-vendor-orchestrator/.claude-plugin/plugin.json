@@ -1,0 +1,19 @@
+{
+  "name": "cross-vendor-orchestrator",
+  "version": "0.1.0",
+  "description": "Orchestrate coding work across model vendors: split the task into packages with their own files and check commands, pair a writer and a breaker from different families, accept only command output, and run a role auction when several models get the same task. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "development",
+  "keywords": [
+    "multi-agent",
+    "orchestration",
+    "code-review",
+    "testing",
+    "llm"
+  ],
+  "skills": "./skills/"
+}
