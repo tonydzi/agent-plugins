@@ -1,0 +1,19 @@
+{
+  "name": "benchmark-writeup",
+  "version": "0.1.0",
+  "description": "Turn a finished benchmark or X-versus-Y comparison into a public write-up a reader can check: method card from the result files, every number traced to a file by grep, weakest point first, leak check, source published before mirrors. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": [
+    "benchmark",
+    "evaluation",
+    "technical-writing",
+    "reproducibility",
+    "methodology"
+  ],
+  "skills": "./skills/"
+}
