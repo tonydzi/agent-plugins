@@ -430,6 +430,21 @@
         "testing",
         "llm"
       ]
+    },
+    {
+      "name": "pr-queue-check",
+      "source": "./plugins/pr-queue-check",
+      "description": "Before opening a pull request in a repository you do not maintain, measure whether a stranger's PR gets read there: contribution locks, open-PR queue, merge pattern, outsider merges and live matching issues, ending in one verdict. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "open-source",
+        "pull-request",
+        "contributing",
+        "github",
+        "maintainers"
+      ]
     }
   ]
 }

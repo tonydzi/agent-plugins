@@ -366,6 +366,18 @@
         "source": "local",
         "path": "./plugins/cross-vendor-orchestrator"
       }
+    },
+    {
+      "name": "pr-queue-check",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pr-queue-check"
+      }
     }
   ]
 }

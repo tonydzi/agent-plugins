@@ -1,0 +1,19 @@
+{
+  "name": "pr-queue-check",
+  "version": "0.1.0",
+  "description": "Before opening a pull request in a repository you do not maintain, measure whether a stranger's PR gets read there: contribution locks, open-PR queue, merge pattern, outsider merges and live matching issues, ending in one verdict. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "development",
+  "keywords": [
+    "open-source",
+    "pull-request",
+    "contributing",
+    "github",
+    "maintainers"
+  ],
+  "skills": "./skills/"
+}

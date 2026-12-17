@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pr-queue-check",
+  "version": "0.1.0",
+  "description": "Before opening a pull request in a repository you do not maintain, measure whether a stranger's PR gets read there: contribution locks, open-PR queue, merge pattern, outsider merges and live matching issues, ending in one verdict. Instructions only, no scripts.",
+  "license": "MIT",
+  "keywords": [
+    "open-source",
+    "pull-request",
+    "contributing",
+    "github",
+    "maintainers"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}
