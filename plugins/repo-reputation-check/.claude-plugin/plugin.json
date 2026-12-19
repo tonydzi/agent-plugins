@@ -1,0 +1,19 @@
+{
+  "name": "repo-reputation-check",
+  "version": "0.1.0",
+  "description": "Desk-check a third-party GitHub repo against your own use case: pulse, issues, README claims, security record and terms risk, ending in a use-case verdict. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "security",
+  "keywords": [
+    "due-diligence",
+    "github",
+    "dependencies",
+    "supply-chain",
+    "repo-health"
+  ],
+  "skills": "./skills/"
+}
