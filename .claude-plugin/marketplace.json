@@ -475,6 +475,23 @@
         "supply-chain",
         "repo-health"
       ]
+    },
+    {
+      "name": "safe-disk-cleanup",
+      "source": "./plugins/safe-disk-cleanup",
+      "description": "Free disk space without losing anything: measure first, protect what must not go, prove recovery, then delete only an approved, re-verified batch. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "disk-space",
+        "cleanup",
+        "backup",
+        "storage",
+        "macos",
+        "windows",
+        "linux"
+      ]
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "name": "safe-disk-cleanup",
+  "version": "0.1.0",
+  "description": "Free disk space without losing anything: measure first, protect what must not go, prove recovery, then delete only an approved, re-verified batch. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": [
+    "disk-space",
+    "cleanup",
+    "backup",
+    "storage",
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "skills": "./skills/"
+}
