@@ -1,0 +1,19 @@
+{
+  "name": "evidence-gated-adoption",
+  "version": "0.1.0",
+  "description": "Adopt an outside idea only with proof: intake, mapping with a no-op check, a before/after test with pre-registered thresholds, a time-boxed trial, promotion with a named consumer, and a separate verify stage. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": [
+    "adoption",
+    "process",
+    "evaluation",
+    "governance",
+    "agents"
+  ],
+  "skills": "./skills/"
+}

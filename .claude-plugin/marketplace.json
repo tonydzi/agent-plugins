@@ -492,6 +492,21 @@
         "windows",
         "linux"
       ]
+    },
+    {
+      "name": "evidence-gated-adoption",
+      "source": "./plugins/evidence-gated-adoption",
+      "description": "Adopt an outside idea only with proof: intake, mapping with a no-op check, a before/after test with pre-registered thresholds, a time-boxed trial, promotion with a named consumer, and a separate verify stage. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "adoption",
+        "process",
+        "evaluation",
+        "governance",
+        "agents"
+      ]
     }
   ]
 }
