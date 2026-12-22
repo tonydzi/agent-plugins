@@ -129,6 +129,84 @@
       "category": "Productivity"
     },
     {
+      "name": "pr-silence-gate",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tonydzi/pr-silence-gate.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "transcript-quote-check",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tonydzi/transcript-quote-check.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "apple-photos-trips",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tonydzi/apple-photos-trips.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "argument-map",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tonydzi/argument-map.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "fluff-scan",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tonydzi/fluff-scan.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "skill-shelf-guard",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tonydzi/skill-shelf-guard.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
       "name": "five-whys-root-cause",
       "policy": {
         "installation": "AVAILABLE",
