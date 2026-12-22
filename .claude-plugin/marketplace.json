@@ -110,6 +110,18 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "bay-area-ai-events",
+      "source": {
+        "source": "github",
+        "repo": "tonydzi/bay-area-ai-events",
+        "ref": "main"
+      },
+      "description": "Pulls Bay Area AI events from the Cerebral Valley sheet, 22 Luma community calendars and 4 public web feeds into one deduplicated ICS file with reminders 14 and 7 days ahead. Ships Python scripts: requires Python 3.9+, standard library only, no API keys, no logins. Reads public pages over the network.",
+      "category": "productivity",
+      "homepage": "https://github.com/tonydzi/bay-area-ai-events",
+      "license": "MIT"
+    },
+    {
       "name": "five-whys-root-cause",
       "source": "./plugins/five-whys-root-cause",
       "description": "Root-cause method for defects that keep coming back: gate on three dated cases, one evidence-backed five-why chain with a falsifier per link, counterfactual proof, minimal fix, and a defect-return test. Instructions only, no scripts.",

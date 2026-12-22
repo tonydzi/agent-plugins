@@ -34,6 +34,7 @@ Replace `break-it-first` with any name from the table.
 | `compact-canon` | Prints a filled 7-header block to paste after /compact so decisions, paths and values survive. | [tonydzi/compact-canon](https://github.com/tonydzi/compact-canon) |
 | `sqlite-graph-memory` | Recall workflow for linked markdown notes through a separately configured sqlite-graph-memory MCP server. | [tonydzi/sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) |
 | `charm-os` | Stop hook that records each turn in a local SQLite file, plus decision memo and trace eval skills. Needs python3. | [tonydzi/charm-os](https://github.com/tonydzi/charm-os) |
+| `bay-area-ai-events` | Pulls Bay Area AI events from the Cerebral Valley sheet, 22 Luma calendars and 4 web feeds into one deduplicated ICS file with 14 and 7 day reminders. Needs Python 3.9+. | [tonydzi/bay-area-ai-events](https://github.com/tonydzi/bay-area-ai-events) |
 | `five-whys-root-cause` | Root-cause a defect that keeps coming back: five whys with evidence at every step. | [`plugins/five-whys-root-cause/`](plugins/five-whys-root-cause/) |
 | `prove-build-works` | Prove a build works before saying done: live data, break it on purpose, rerun. | [`plugins/prove-build-works/`](plugins/prove-build-works/) |
 | `session-handoff` | Hand a task to another agent session or machine without losing state. | [`plugins/session-handoff/`](plugins/session-handoff/) |
@@ -64,7 +65,7 @@ All plugins except `charm-os` are instructions only: they ship markdown skills a
 describe the same plugins for their respective clients. A source can point to:
 
 - The `plugin/` folder of an external repository on its `main` branch.
-- The root of an external repository, as with `charm-os`.
+- The root of an external repository, as with `charm-os` and `bay-area-ai-events`.
 - A directory in this catalog under `plugins/<name>/`.
 
 ## License
