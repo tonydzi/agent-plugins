@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "two-agent-pact",
+  "version": "0.1.0",
+  "description": "A working protocol for two or more coding agents sharing a folder: typed messages with a round cap, one writer per file, review by file hash, red-first tests and safe wake-ups. Instructions only, no scripts.",
+  "license": "MIT",
+  "keywords": [
+    "multi-agent",
+    "protocol",
+    "code-review",
+    "testing",
+    "llm"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}

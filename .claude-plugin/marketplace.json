@@ -591,6 +591,21 @@
         "governance",
         "agents"
       ]
+    },
+    {
+      "name": "two-agent-pact",
+      "source": "./plugins/two-agent-pact",
+      "description": "A working protocol for two or more coding agents sharing a folder: typed messages with a round cap, one writer per file, review by file hash, red-first tests and safe wake-ups. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "multi-agent",
+        "protocol",
+        "code-review",
+        "testing",
+        "llm"
+      ]
     }
   ]
 }

@@ -517,6 +517,18 @@
         "source": "local",
         "path": "./plugins/evidence-gated-adoption"
       }
+    },
+    {
+      "name": "two-agent-pact",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/two-agent-pact"
+      }
     }
   ]
 }

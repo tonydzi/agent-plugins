@@ -1,0 +1,13 @@
+{
+  "name": "two-agent-pact",
+  "version": "0.1.0",
+  "description": "A working protocol for two or more coding agents sharing a folder: typed messages with a round cap, one writer per file, review by file hash, red-first tests and safe wake-ups. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "development",
+  "keywords": ["multi-agent", "protocol", "code-review", "testing", "llm"],
+  "skills": "./skills/"
+}
