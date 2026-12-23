@@ -1,0 +1,13 @@
+{
+  "name": "test-and-passport",
+  "version": "0.1.0",
+  "description": "Give every script or routine a regression test the suite really runs and a short repair passport: failing check first, ten test classes, red proof and pass or fail counts. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "development",
+  "keywords": ["testing", "regression", "documentation", "maintenance"],
+  "skills": "./skills/"
+}

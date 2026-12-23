@@ -529,6 +529,18 @@
         "source": "local",
         "path": "./plugins/two-agent-pact"
       }
+    },
+    {
+      "name": "test-and-passport",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/test-and-passport"
+      }
     }
   ]
 }
