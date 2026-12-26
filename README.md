@@ -57,8 +57,14 @@ Replace `break-it-first` with any name from the table.
 | `merged-branch-cleanup` | Verify branch tips are merged before cleaning up Git branches. | [`plugins/merged-branch-cleanup/`](plugins/merged-branch-cleanup/) |
 | `safe-app-restart` | Restart a single unresponsive app while preserving resumable state. | [`plugins/safe-app-restart/`](plugins/safe-app-restart/) |
 
-All plugins except `charm-os` are instructions only: they ship markdown skills and run no code.
-`charm-os` ships a Stop hook that runs locally and sends nothing over the network.
+Eight plugins ship Python code that runs on your machine:
+
+- `charm-os`: a Stop hook that runs locally and sends nothing over the network.
+- `pr-silence-gate`: a PreToolUse hook that runs before every shell command and makes read-only GitHub calls through `gh`.
+- `bay-area-ai-events`: scripts that read public web pages.
+- `transcript-quote-check`, `apple-photos-trips`, `argument-map`, `fluff-scan` and `skill-shelf-guard`: local scripts, no network.
+
+All other plugins are instructions only: they ship markdown skills and no code.
 
 ## Coming next
 
