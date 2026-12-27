@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "resume-after-crash",
+  "version": "0.1.0",
+  "description": "Recovery routine for a crashed or interrupted agent session: check the clock, rebuild the last state from durable records, ping what the work depends on, and name the next step. Instructions only, no scripts.",
+  "license": "MIT",
+  "keywords": [
+    "session",
+    "recovery",
+    "crash",
+    "context",
+    "agents"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}

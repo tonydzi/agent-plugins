@@ -620,6 +620,36 @@
         "documentation",
         "maintenance"
       ]
+    },
+    {
+      "name": "resume-after-crash",
+      "source": "./plugins/resume-after-crash",
+      "description": "Recovery routine for a crashed or interrupted agent session: check the clock, rebuild the last state from durable records, ping what the work depends on, and name the next step. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "session",
+        "recovery",
+        "crash",
+        "context",
+        "agents"
+      ]
+    },
+    {
+      "name": "agent-onboarding-exam",
+      "source": "./plugins/agent-onboarding-exam",
+      "description": "Onboard a new model or coding harness into a project: set up what it reads, give it an open-book exam with a false premise and an injection trap, grade it with another vendor, record what to trust. Instructions only.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "onboarding",
+        "multi-agent",
+        "evaluation",
+        "prompt-injection",
+        "llm"
+      ]
     }
   ]
 }

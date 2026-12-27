@@ -1,0 +1,13 @@
+{
+  "name": "agent-onboarding-exam",
+  "version": "0.1.0",
+  "description": "Onboard a new model or coding harness into a project: set up what it reads, give it an open-book exam with a false premise and an injection trap, grade it with another vendor, record what to trust. Instructions only.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "development",
+  "keywords": ["onboarding", "multi-agent", "evaluation", "prompt-injection", "llm"],
+  "skills": "./skills/"
+}
