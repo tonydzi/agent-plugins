@@ -577,6 +577,18 @@
         "source": "local",
         "path": "./plugins/syncthing-recovery"
       }
+    },
+    {
+      "name": "recurring-job-setup",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "local",
+        "path": "./plugins/recurring-job-setup"
+      }
     }
   ]
 }

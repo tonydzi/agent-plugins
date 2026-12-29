@@ -665,6 +665,21 @@
         "recovery",
         "rest-api"
       ]
+    },
+    {
+      "name": "recurring-job-setup",
+      "source": "./plugins/recurring-job-setup",
+      "description": "Set up a recurring automation that delivers: find existing jobs, pick the simplest mechanism, name the consumer, prove the first unattended run and watch the age of the output. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "automation",
+        "cron",
+        "scheduled-tasks",
+        "monitoring",
+        "n8n"
+      ]
     }
   ]
 }

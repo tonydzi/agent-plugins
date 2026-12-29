@@ -1,0 +1,19 @@
+{
+  "name": "recurring-job-setup",
+  "version": "0.1.0",
+  "description": "Set up a recurring automation that delivers: find existing jobs, pick the simplest mechanism, name the consumer, prove the first unattended run and watch the age of the output. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": [
+    "automation",
+    "cron",
+    "scheduled-tasks",
+    "monitoring",
+    "n8n"
+  ],
+  "skills": "./skills/"
+}
