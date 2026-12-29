@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "syncthing-recovery",
+  "version": "0.1.0",
+  "description": "Recover a Syncthing setup where devices stopped seeing each other: rule out sleep, verify the hub identity on the live REST API, handle a destroyed home directory, re-pair peers and prove reconnection. Instructions only, no scripts.",
+  "license": "MIT",
+  "keywords": [
+    "syncthing",
+    "sync",
+    "troubleshooting",
+    "recovery",
+    "rest-api"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}

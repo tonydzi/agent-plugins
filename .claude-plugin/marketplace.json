@@ -650,6 +650,21 @@
         "prompt-injection",
         "llm"
       ]
+    },
+    {
+      "name": "syncthing-recovery",
+      "source": "./plugins/syncthing-recovery",
+      "description": "Recover a Syncthing setup where devices stopped seeing each other: rule out sleep, verify the hub identity on the live REST API, handle a destroyed home directory, re-pair peers and prove reconnection. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "syncthing",
+        "sync",
+        "troubleshooting",
+        "recovery",
+        "rest-api"
+      ]
     }
   ]
 }

@@ -565,6 +565,18 @@
         "source": "local",
         "path": "./plugins/agent-onboarding-exam"
       }
+    },
+    {
+      "name": "syncthing-recovery",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "local",
+        "path": "./plugins/syncthing-recovery"
+      }
     }
   ]
 }
