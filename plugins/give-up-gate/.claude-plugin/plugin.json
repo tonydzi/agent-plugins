@@ -1,0 +1,19 @@
+{
+  "name": "give-up-gate",
+  "version": "0.1.0",
+  "description": "Stop an agent before it says it has no access, asks the user to click something, asks a permission it already has, rebuilds what exists, or states a guess as fact. A short evidence check before the reply. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": [
+    "autonomy",
+    "verification",
+    "agent-behavior",
+    "guardrails",
+    "evidence"
+  ],
+  "skills": "./skills/"
+}
