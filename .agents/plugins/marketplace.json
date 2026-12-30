@@ -601,6 +601,18 @@
         "source": "local",
         "path": "./plugins/give-up-gate"
       }
+    },
+    {
+      "name": "pr-send-gate",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pr-send-gate"
+      }
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "name": "pr-send-gate",
+  "version": "0.1.0",
+  "description": "A last check before a finished pull request or comment goes to a repository you do not maintain: whose request it answers, project rules on agents, duplicates, one open PR per repository, proof that the code ran, sourced facts, and a follow-up watch. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "development",
+  "keywords": [
+    "pull-request",
+    "open-source",
+    "contributing",
+    "github",
+    "review"
+  ],
+  "skills": "./skills/"
+}
