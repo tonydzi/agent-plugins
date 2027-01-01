@@ -710,6 +710,21 @@
         "github",
         "review"
       ]
+    },
+    {
+      "name": "ask-debt-audit",
+      "source": "./plugins/ask-debt-audit",
+      "description": "Measure how often your agent stops to ask a human, how many of those questions expired unanswered, and which ones it should never have asked. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "autonomy",
+        "human-in-the-loop",
+        "approvals",
+        "metrics",
+        "agent-behavior"
+      ]
     }
   ]
 }

@@ -613,6 +613,18 @@
         "source": "local",
         "path": "./plugins/pr-send-gate"
       }
+    },
+    {
+      "name": "ask-debt-audit",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ask-debt-audit"
+      }
     }
   ]
 }
