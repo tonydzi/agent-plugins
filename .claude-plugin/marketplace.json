@@ -725,6 +725,21 @@
         "metrics",
         "agent-behavior"
       ]
+    },
+    {
+      "name": "root-fix-rollout",
+      "source": "./plugins/root-fix-rollout",
+      "description": "Fix a broken mechanism at the root, then get evidence from every machine that the fix is there, or name the ones that are behind. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "debugging",
+        "root-cause",
+        "rollout",
+        "canary",
+        "verification"
+      ]
     }
   ]
 }

@@ -625,6 +625,18 @@
         "source": "local",
         "path": "./plugins/ask-debt-audit"
       }
+    },
+    {
+      "name": "root-fix-rollout",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/root-fix-rollout"
+      }
     }
   ]
 }
