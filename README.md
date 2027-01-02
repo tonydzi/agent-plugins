@@ -56,11 +56,13 @@ Replace `break-it-first` with any name from the table.
 | `external-tool-verdict` | Trial a third-party tool in a sandbox and decide whether to adopt it. | [`plugins/external-tool-verdict/`](plugins/external-tool-verdict/) |
 | `merged-branch-cleanup` | Verify branch tips are merged before cleaning up Git branches. | [`plugins/merged-branch-cleanup/`](plugins/merged-branch-cleanup/) |
 | `safe-app-restart` | Restart a single unresponsive app while preserving resumable state. | [`plugins/safe-app-restart/`](plugins/safe-app-restart/) |
+| `shell-guards` | PreToolUse hook and CLI with seven guards for risky shell commands: lost exit codes behind a pipe, zsh word splitting, bare `cd`, whole-disk searches, heredoc-mangled code, destructive commands, writes outside the workspace. Warns by default, blocks only what you switch on. Needs Python 3.9+. | [`plugins/shell-guards/`](plugins/shell-guards/) |
 
-Eight plugins ship Python code that runs on your machine:
+Nine plugins ship Python code that runs on your machine:
 
 - `charm-os`: a Stop hook that runs locally and sends nothing over the network.
 - `pr-silence-gate`: a PreToolUse hook that runs before every shell command and makes read-only GitHub calls through `gh`.
+- `shell-guards`: a PreToolUse hook that runs locally before every shell command and sends nothing over the network.
 - `bay-area-ai-events`: scripts that read public web pages.
 - `transcript-quote-check`, `apple-photos-trips`, `argument-map`, `fluff-scan` and `skill-shelf-guard`: local scripts, no network.
 

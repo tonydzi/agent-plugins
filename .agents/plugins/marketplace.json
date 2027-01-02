@@ -661,6 +661,18 @@
         "source": "local",
         "path": "./plugins/declined-decisions-log"
       }
+    },
+    {
+      "name": "shell-guards",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "security",
+      "source": {
+        "source": "local",
+        "path": "./plugins/shell-guards"
+      }
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "default_mode": "warn",
+  "rules": {
+    "destructive/rm-root": "block",
+    "destructive/disk-write": "block",
+    "destructive/git-force-push": "block",
+    "write-outside-workspace/protected": "block",
+    "zsh-wordsplit": "warn",
+    "broad-search/rg": "off"
+  },
+  "options": {
+    "shell": "auto",
+    "allowed_roots": ["${PROJECT_DIR}", "~/work/acme-shop-docs"],
+    "allow_temp": true,
+    "protected_paths": ["~/.ssh/*", "~/.aws/*", "*/.env", "*/secrets/*"],
+    "broad_roots": ["/srv/archive", "~/Dropbox"],
+    "max_depth_ok": 2
+  }
+}

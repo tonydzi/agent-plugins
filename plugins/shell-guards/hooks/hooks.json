@@ -1,0 +1,17 @@
+{
+  "description": "shell-guards: check each Bash command before it runs. Warns by default.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/shell_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

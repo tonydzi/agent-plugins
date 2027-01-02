@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "shell-guards",
+  "version": "0.1.0",
+  "description": "Seven PreToolUse guards for the shell commands an agent runs: lost exit code behind a pipe, zsh not splitting $VAR, cd outside a subshell, whole-disk find/grep, code written through an unquoted heredoc, destructive git/rm commands, writes outside the project. Warns by default; blocks only what the settings file names. Needs Python 3.9+, no network.",
+  "license": "MIT",
+  "keywords": [
+    "hooks",
+    "shell",
+    "safety",
+    "guardrails",
+    "pretooluse"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}
