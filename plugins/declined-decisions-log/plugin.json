@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "declined-decisions-log",
+  "version": "0.1.0",
+  "description": "Stop an agent from pitching the same rejected idea again: one register of declined and deferred proposals with what, why and revisit-if, checked before a new proposal and updated when one is turned down. Instructions only, no scripts.",
+  "license": "MIT",
+  "keywords": [
+    "decision-log",
+    "memory",
+    "planning",
+    "agents",
+    "workflow"
+  ],
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  }
+}

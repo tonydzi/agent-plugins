@@ -740,6 +740,36 @@
         "canary",
         "verification"
       ]
+    },
+    {
+      "name": "memory-index-tidy",
+      "source": "./plugins/memory-index-tidy",
+      "description": "Shrink an always-loaded agent memory index (such as MEMORY.md) without losing recall: one writer per index, pointers for orphan notes, verbatim hub folding, an archive that is not loaded, and a check that every note stays reachable. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "memory",
+        "claude-md",
+        "agents-md",
+        "context",
+        "maintenance"
+      ]
+    },
+    {
+      "name": "declined-decisions-log",
+      "source": "./plugins/declined-decisions-log",
+      "description": "Stop an agent from pitching the same rejected idea again: one register of declined and deferred proposals with what, why and revisit-if, checked before a new proposal and updated when one is turned down. Instructions only, no scripts.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "decision-log",
+        "memory",
+        "planning",
+        "agents",
+        "workflow"
+      ]
     }
   ]
 }

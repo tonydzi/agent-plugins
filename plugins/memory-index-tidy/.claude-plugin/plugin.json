@@ -1,0 +1,19 @@
+{
+  "name": "memory-index-tidy",
+  "version": "0.1.0",
+  "description": "Shrink an always-loaded agent memory index (such as MEMORY.md) without losing recall: one writer per index, pointers for orphan notes, verbatim hub folding, an archive that is not loaded, and a check that every note stays reachable. Instructions only, no scripts.",
+  "author": {
+    "name": "Anton Dziatkovskii",
+    "url": "https://github.com/tonydzi"
+  },
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": [
+    "memory",
+    "claude-md",
+    "agents-md",
+    "context",
+    "maintenance"
+  ],
+  "skills": "./skills/"
+}
